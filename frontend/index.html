@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>MedAssist — Care, Hospitals & Funding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <span>Support: 24/7 Emergency Guidance · Call 108 / 112</span>
+  <span>MedAssist Care Navigation Portal</span>
+</div>
+
+<header class="navbar">
+  <a href="#home" class="brand">
+    <span class="brand-icon">+</span>
+    <b>MedAssist</b>
+  </a>
+  <nav class="nav-links" aria-label="Main navigation">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#workspace" id="nav-hospitals">Hospitals</a>
+    <a href="#workspace" id="nav-finance">Finance</a>
+  </nav>
+  <div class="nav-actions">
+    <button type="button" class="btn-outline" id="btn-print">Print</button>
+    <a class="btn-sos" href="tel:108">Call 108</a>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <span class="hero-badge">Hospital & Medical Assistance</span>
+    <h1>Smart Medical Care, Hospitals & Funding in One Place</h1>
+    <p>Check symptoms instantly, locate nearby emergency hospitals by GPS or city, calculate treatment shortfalls, and explore public health schemes.</p>
+    <div class="hero-btns">
+      <button type="button" class="btn-primary" id="hero-chat">Start Triage Chat →</button>
+      <a href="tel:108" class="hero-call">
+        <span class="call-icon">☎</span>
+        <div>
+          <small>Emergency Call</small>
+          <strong>108 / 112</strong>
+        </div>
+      </a>
+    </div>
+    <div class="hours-card">
+      <h4>Availability</h4>
+      <div><span>Medical Triage Bot</span><strong>24/7 Online</strong></div>
+      <div><span>Hospital & Scheme Data</span><strong>Always Active</strong></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="pulse-dot"></div>
+      <h3>Emergency Ready</h3>
+      <p>Instant routing from symptom check to nearest emergency hospital and financial schemes.</p>
+      <ul>
+        <li>✓ General & Emergency Triage</li>
+        <li>✓ GPS + City Fallback Finder</li>
+        <li>✓ PM-JAY & CMCHIS Guidance</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-media">
+    <div class="glass-badge">
+      <strong>Quality Healthcare</strong>
+      <p>Structured triage flow connecting patients to hospitals and financial support.</p>
+    </div>
+  </div>
+  <div class="about-info">
+    <span class="sec-label">About MedAssist</span>
+    <h2>Our Practice: Fast Guidance, Clear Care Path</h2>
+    <p>MedAssist turns medical queries into actionable next steps—separating routine guidance from urgent emergencies that need immediate hospital routing and cost planning.</p>
+    <div class="stat-grid">
+      <div class="stat dark">
+        <strong>108 / 112</strong>
+        <span>Emergency Helpline</span>
+      </div>
+      <div class="stat">
+        <strong>Rs 5L</strong>
+        <span>PM-JAY Coverage</span>
+      </div>
+      <div class="stat">
+        <strong>24/7</strong>
+        <span>Triage Support</span>
+      </div>
+    </div>
+    <a href="#workspace" class="btn-primary">Open Care Workspace →</a>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="sec-head">
+    <span class="sec-label">Services</span>
+    <h2>Our Medical Navigation Services</h2>
+  </div>
+  <div class="service-grid">
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div>
+            <div class="service-top">01</div>
+            <div class="service-pill">Primary & Triage Care</div>
+            <p>Hover to see details or click to start symptom triage.</p>
+          </div>
+          <span class="flip-hint">Hover to flip ↻</span>
+        </div>
+        <div class="flip-back">
+          <h3>Symptom Triage</h3>
+          <p>Instant guidance for fever, cold, headache, stomach upset, and diabetes with emergency red-flag detection.</p>
+          <button type="button" class="btn-primary" data-open="triage">Try Triage →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div>
+            <div class="service-top">02</div>
+            <div class="service-pill dark">Emergency Hospitals</div>
+            <p>Hover to see details or find nearby hospitals by GPS or city.</p>
+          </div>
+          <span class="flip-hint">Hover to flip ↻</span>
+        </div>
+        <div class="flip-back">
+          <h3>Hospital Finder</h3>
+          <p>Filter Government and Private emergency hospitals with distance, ETA, phone numbers, and Google Maps links.</p>
+          <button type="button" class="btn-primary" data-open="hospitals">Find Hospitals →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div>
+            <div class="service-top">03</div>
+            <div class="service-pill dark">Finance & Schemes</div>
+            <p>Hover to see details or calculate your treatment shortfall.</p>
+          </div>
+          <span class="flip-hint">Hover to flip ↻</span>
+        </div>
+        <div class="flip-back">
+          <h3>Costs & Schemes</h3>
+          <p>Check out-of-pocket shortfalls and view Ayushman Bharat PM-JAY, CMCHIS, Jan Aushadhi, and Relief Funds.</p>
+          <button type="button" class="btn-primary" data-open="finance">Plan Costs →</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="workspace" class="workspace">
+  <div class="sec-head">
+    <span class="sec-label">Live Workspace</span>
+    <h2>Symptom Log & Care Path</h2>
+  </div>
+  <div class="work-grid">
+    <div class="card-panel">
+      <div class="panel-head">
+        <div>
+          <h3>Symptom & Triage Log</h3>
+          <p class="muted">Synced with the floating assistant on the bottom right.</p>
+        </div>
+        <button type="button" class="btn-mini" id="clear-log">Clear log</button>
+      </div>
+      <div id="log" class="log-box" aria-live="polite"></div>
+      <div class="chips">
+        <button type="button" data-q="I have fever and headache">Fever & headache</button>
+        <button type="button" data-q="chest pain and sweating">Chest pain</button>
+        <button type="button" data-q="how to manage diabetes">Diabetes care</button>
+        <button type="button" data-q="stomach upset and vomiting">Stomach upset</button>
+      </div>
+      <div class="voice-bar">
+        <select id="voice-lang" aria-label="Voice language">
+          <option value="en">English (en-IN)</option>
+          <option value="ta">தமிழ் / Tamil (ta-IN)</option>
+        </select>
+        <button type="button" class="btn-mini" id="voice-speak-toggle">🔊 Auto-Speak: ON</button>
+      </div>
+      <form id="form" class="chat-form">
+        <input id="msg" autocomplete="off" placeholder="Describe symptoms or use mic..." />
+        <button type="button" class="btn-mic" id="mic-main" title="Speak">🎤</button>
+        <button type="submit" class="btn-primary">Send</button>
+      </form>
+    </div>
+
+    <aside class="card-panel">
+      <h3>Care Path</h3>
+      <ol id="path" class="care-path">
+        <li data-s="query" class="on">Describe problem</li>
+        <li data-s="triage">Urgency check</li>
+        <li data-s="location">Location / City</li>
+        <li data-s="hospital">Hospitals</li>
+        <li data-s="funding">Costs & schemes</li>
+      </ol>
+      <div id="panel"></div>
+    </aside>
+  </div>
+</section>
+
+<section class="side-bot" id="side-bot" aria-label="MedAssist Chatbot">
+  <div class="bot-head">
+    <div>
+      <strong>MedAssist Chatbot</strong>
+      <small>Online · Instant Triage</small>
+    </div>
+    <button type="button" class="bot-min" id="bot-min" aria-label="Minimize chatbot">_</button>
+  </div>
+  <div id="bot-log" class="bot-log"></div>
+  <form id="bot-form" class="bot-form">
+    <input id="bot-msg" autocomplete="off" placeholder="Ask or use mic..." />
+    <button type="button" class="btn-mic sm" id="mic-bot" title="Speak">🎤</button>
+    <button type="submit">Ask</button>
+  </form>
+</section>
+<button type="button" class="bot-fab" id="bot-toggle">💬 Chatbot</button>
+
+<footer>
+  General information only. Not a medical diagnosis. In an emergency, call 108 or 112 immediately.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
